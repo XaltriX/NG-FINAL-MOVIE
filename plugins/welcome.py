@@ -248,7 +248,7 @@ async def wl_cb(client, q):
     if act == "add":
         _wait[uid] = ("add", -1, q.message)
         return await q.message.edit_text("<b>➕ Send the button as:</b>\n<code>Button text | https://link</code>\n\n"
-                                         "Example: <code>Join Channel | https://t.me/NeonGhost_Network</code>",
+                                         "Example: <code>Join Channel | https://t.me/NyxBay</code>",
                                          reply_markup=M([[B("⬅️ Cancel", callback_data="wl#home")]]),
                                          parse_mode=enums.ParseMode.HTML)
     if act == "ed" and 0 <= i < len(bs):

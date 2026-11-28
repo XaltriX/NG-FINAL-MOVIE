@@ -14,7 +14,7 @@ from pyrogram.types import ChatPermissions, InlineKeyboardButton as B, InlineKey
 
 import botcfg
 from database.users_chats_db import db
-from info import ADMINS, LOG_CHANNEL
+from info import ADMINS, LOG_CHANNEL, NEW_BRAND
 from plugins.group_clean import _can_manage
 from utils import temp
 
@@ -112,7 +112,7 @@ async def _find_spam(client, message):
     """-> (kind, detail) of the first violation, or None.  kinds: link, mention, forward, button, via"""
     allow = set(await _allowed_list())
     me = (temp.U_NAME or client.me.username or "").lower()
-    allow |= {f"t.me/{me}", f"@{me}"}
+    allow |= {f"t.me/{me}", f"@{me}", f"t.me/{NEW_BRAND.lower()}", f"@{NEW_BRAND.lower()}"}
     ok = lambda x: any(a in x for a in allow)
     # 1) forwarded from a channel / group / bot
     fc = _fwd_chat(message)

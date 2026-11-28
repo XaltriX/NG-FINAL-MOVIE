@@ -1,10 +1,10 @@
-"""Search result card: caption builder + button restyler (NeonGhost Network)."""
+"""Search result card: caption builder + button restyler (NyxBay)."""
 import re
 import html
 from pyrogram.types import InlineKeyboardButton
 from languages import ubold
 
-BRAND = "NeonGhost Network"
+BRAND = "NyxBay"
 _SERIES_RE = re.compile(r"\bs\d{1,2}\b|\bs\d{1,2}\s?e\d{1,3}\b|\bseason\b|\bepisode\b|\be\d{2,3}\b", re.I)
 _Q_RE = re.compile(r"\b(2160p|4k|1440p|1080p|720p|576p|480p|360p)\b", re.I)
 _SE_RE = re.compile(r"\bS(\d{1,2})[\s._-]*E(\d{1,3})\b", re.I)

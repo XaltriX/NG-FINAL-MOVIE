@@ -11,7 +11,7 @@ class script(object):
 <b>🔔 ʟᴀᴛᴇꜱᴛ ᴄᴏɴᴛᴇɴᴛ:</b>
 https://t.me/+ohVvBiblfV80MGZl
 
-<b>✦ ᴘᴏᴡᴇʀᴇᴅ ʙʏ @NeonGhost_Network</b>
+<b>✦ ᴘᴏᴡᴇʀᴇᴅ ʙʏ @NyxBay</b>
 """
 
     HELP_TXT = """<b>
@@ -253,7 +253,7 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <code>{}</code>"""
 
-    CAPTION = """<b><a href="https://t.me/NeonGhost_Network">🎬 𝑻𝒊𝒕𝒍𝒆 : {file_name}
+    CAPTION = """<b><a href="https://t.me/NyxBay">🎬 𝑻𝒊𝒕𝒍𝒆 : {file_name}
 
 📦 𝑺𝒊𝒛𝒆 : {file_size}
 🎞 𝑺𝒆𝒂𝒔𝒐𝒏  : {season} 
@@ -261,7 +261,7 @@ Mᴇꜱꜱᴀɢᴇ : <code>{}</code>"""
 🔊 𝑨𝒖𝒅𝒊𝒐 : {audio}</a></b>
 ★━━━━━━━━━━━━━━━━━━━━━★
 <b>❣️ 𝑷𝒐𝒘𝒆𝒓𝒆𝒅 𝑩𝒚 𝖩𝗈𝗂𝗇✅➥:</b>
-<a href="https://t.me/NeonGhost_Network">🎞️『 𝙉𝙚𝙤𝙣𝙂𝙝𝙤𝙨𝙩_𝙉𝙚𝙩𝙬𝙤𝙧𝙠 』𓆩ꨄ︎𓆪</a>
+<a href="https://t.me/NyxBay">🎞️『 𝙉𝙮𝙭𝘽𝙖𝙮 』𓆩ꨄ︎𓆪</a>
 """
 
 
@@ -275,7 +275,7 @@ Mᴇꜱꜱᴀɢᴇ : <code>{}</code>"""
 🔥 𝑹𝒂𝒕𝒊𝒏𝒈 : <b>{rating}</b>
 {episodes}
 ⚠️ Dɪsᴄʟᴀɪᴍᴇʀ: ɴᴏ ғɪʟᴇs ʜᴏsᴛᴇᴅ ᴏɴ ᴏᴜʀ sᴇʀᴠᴇʀ. ᴡᴇ ᴏɴʟʏ sʜᴀʀᴇ ɪɴᴛᴇʀɴᴇᴛ-ʙᴀsᴇᴅ ʟɪɴᴋs. ᴀʟʟ ʀɪɢʜᴛs ʙᴇʟᴏɴɢ ᴛᴏ ᴛʜᴇɪʀ ʀᴇsᴘᴇᴄᴛɪᴠᴇ ᴏᴡɴᴇʀs.
-\n🌿 𝑷𝒐𝒘𝒆𝒓𝒆𝒅 𝒃𝒚 : 『 𝙉𝙚𝙤𝙣𝙂𝙝𝙤𝙨𝙩_𝙉𝙚𝙩𝙬𝙤𝙧𝙠 』
+\n🌿 𝑷𝒐𝒘𝒆𝒓𝒆𝒅 𝒃𝒚 : 『 𝙉𝙮𝙭𝘽𝙖𝙮 』
 """
 
 
@@ -291,7 +291,7 @@ Mᴇꜱꜱᴀɢᴇ : <code>{}</code>"""
 <b>Requested by : {message.from_user.mention}</b>"""
 
     LOGO = r"""
-   ★【☆】★【𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫_𝐁𝐨𝐲™(𝙉𝙚𝙤𝙣𝙂𝙝𝙤𝙨𝙩_𝙉𝙚𝙩𝙬𝙤𝙧𝙠😝)】★【☆】★
+   ★【☆】★【𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫_𝐁𝐨𝐲™(𝙉𝙮𝙭𝘽𝙖𝙮😝)】★【☆】★
 
     𝙱𝙾𝚃 𝚆𝙾𝚁𝙺𝙸𝙽𝙶 𝙿𝚁𝙾𝙿𝙴𝚁𝙻𝚈....
     """
@@ -371,7 +371,7 @@ Mᴇꜱꜱᴀɢᴇ : <code>{}</code>"""
 👉 <b>Jᴜꜱᴛ ᴄʟɪᴄᴋ ᴏɴ /plan ᴛᴏ ʀᴇɴᴇᴡ ɴᴏᴡ!</b>
 
 💖 <b>Tʜᴀɴᴋ ʏᴏᴜ ꜰᴏʀ ᴜꜱɪɴɢ ᴏᴜʀ ᴘʀᴇᴍɪᴜᴍ ꜱᴇʀᴠɪᴄᴇꜱ!</b>
-<b>— [ 𝙉𝙚𝙤𝙣𝙂𝙝𝙤𝙨𝙩_𝙉𝙚𝙩𝙬𝙤𝙧𝙠 ]</b>
+<b>— [ 𝙉𝙮𝙭𝘽𝙖𝙮 ]</b>
 
 <blockquote>⚠️ <b>Aapka Premium Access expire ho gaya hai.</b>
 Ab aapke account par limits wapas lag chuki hain. Unlimited downloading aur streaming jaise VIP features ab band hain. 

@@ -732,7 +732,7 @@ async def save_group_settings(group_id, key, value):
 
 
 # ============================================================
-# BRANDING / CAPTION / FORWARD HELPERS  (NeonGhost_Network)
+# BRANDING / CAPTION / FORWARD HELPERS  (NyxBay)
 # ============================================================
 def _build_old_brand_regex():
     names = [re.escape(n).replace('_', r'[_\s.\-]?') for n in OLD_BRAND_NAMES]
