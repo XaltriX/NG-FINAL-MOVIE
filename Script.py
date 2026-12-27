@@ -65,7 +65,7 @@ https://t.me/+ohVvBiblfV80MGZl
     # Multi-DB stats templates — built to support 2 to 5 databases dynamically.
     # p_ttishow.py loops MULTI_STATUS_DB_BLOCK_TXT once per configured database
     # and stitches header + blocks + footer together.
-    MULTI_STATUS_HEADER_TXT = """<b><blockquote>🌿 ᴍᴀɪɴᴛᴀɪɴᴇᴅ ʙʏ : 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫_𝐁𝐨𝐲™(𝓐𝓷𝓴𝓲𝓽_𝓜𝓮𝓮𝓷𝓪😝)</a></blockquote>
+    MULTI_STATUS_HEADER_TXT = """<b><blockquote>🌿 ᴍᴀɪɴᴛᴀɪɴᴇᴅ ʙʏ : NeonGhost </a></blockquote>
 
 ╭──[ 👨‍❤️‍👨 ᴜsᴇʀs ᴅᴀᴛᴀʙᴀsᴇ 👨‍❤️‍👨 ] ──⍟
 │
