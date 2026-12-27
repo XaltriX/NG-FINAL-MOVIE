@@ -119,7 +119,7 @@ LOG_API_CHANNEL = int(environ.get('LOG_API_CHANNEL', '-100'))  # Group settings 
 # ============================
 # Channel & Group Links Configuration
 # ============================
-GRP_LNK = environ.get('GRP_LNK', 'https://t.me/MOVIE_REQUESTX') # Group link for the bot
+GRP_LNK = environ.get('GRP_LNK', 'https://t.me/Movies_Request_Group_ss') # Group link for the bot
 OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/NeonGhost') # Owner link for the bot
 UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/+P_K9uiyMzxo5MDZl') # Update channel link for the bot
 
@@ -162,8 +162,8 @@ MELCOW_NEW_USERS = is_enabled((environ.get('MELCOW_NEW_USERS', "False")), False)
 FORWARD_ALLOWED = is_enabled(environ.get('FORWARD_ALLOWED', "True"), True)
 
 # Branding: old names found in file name / caption / template are replaced by NEW_BRAND
-NEW_BRAND = environ.get('NEW_BRAND', 'NeonGhost_Network')
-OLD_BRAND_NAMES = [n for n in environ.get('OLD_BRAND_NAMES', 'AJK_BOY_OFFICAL AJK_BOY_OFFICIAL Tokyo_Updates').split() if n]
+NEW_BRAND = environ.get('NEW_BRAND', 'NyxBay')
+OLD_BRAND_NAMES = [n for n in environ.get('OLD_BRAND_NAMES', 'AJK_BOY_OFFICAL AJK_BOY_OFFICIAL Tokyo_Updates NeonGhost_Network').split() if n]
 PM_SEARCH = bool(environ.get('PM_SEARCH', True))  # PM Search On (True) / Off (False)
 EMOJI_MODE = bool(environ.get('EMOJI_MODE', False))  # Emoji status On (True) / Off (False)
 BUTTON_MODE = is_enabled((environ.get('BUTTON_MODE', "False")), False) # pm & Group button or link mode (True) / Off (False)
